@@ -1,0 +1,2 @@
+-- Defaults are created per authenticated user by the on_auth_user_created trigger.
+-- Keep this file intentionally empty so test data is never shared between users.
